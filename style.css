@@ -1,0 +1,86 @@
+body{
+    background-color: darkkhaki;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.cabecalho{
+    background-color: darkgreen;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    width: 100%;
+    border-radius: 10px;
+}
+.portf{
+    color: darkkhaki;
+    display: flex;
+    font-size: 30px;
+    background-color: darkgreen;
+}
+main{
+    width: 70%;
+    border-radius: 10px;
+    padding: 10px;
+    border: 3px; color: rgb(255, 255, 255);
+    background-color: rgb(195, 208, 218);
+
+}
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+img{
+    height: 500px;
+    width: 400px;
+    padding: 20px;
+}
+div{
+    text-align: center
+}
+.container{
+    width: 80%;
+    margin: 3opx auto;
+    background: darkgreen;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0;
+    text-align: center;
+}
+h2{
+    color: darkkhaki;
+    margin-top: 2opx;
+    text-align: center;
+}
+hr{
+    border: 1px; color: rgb(195, 208, 218);
+    margin: 20px;
+}
+h3{
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-align: center;
+}
+th{
+    background: darkkhaki;
+}
+td{
+    border: 1px; color: rgb(195, 208, 218);
+    text-align: center;
+    padding: 12px;
+}
+ul{
+    margin-left: 20px;
+    line-height: 1.8;
+    list-style: none;
+}
+table{
+    margin: 0 auto;
+    text-align: center;
+}
